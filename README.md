@@ -30,7 +30,6 @@ Hello world, I am **Karan Gupta** – a 19-year-old IGNOU B.Com student from Ran
   - [Month 2](#month-2--building-structure)
   - [Month 2.5](#month-25--milestone-canvas--reactivity)
   - [Month 3](#month-3--ai--decision-trees)
-  - [Month 3.5](#month-35--advanced-logic)
   - [Month 4.5](#month-45--milestone-carrom-)
 - [Connect With Me](#-connect-with-me)
 - [MIT License](#-license)
@@ -45,8 +44,8 @@ I'm mostly into:
 - **Vanilla JS** (no frameworks!)
 - **WebGPU & WGSL** (graphics/compute shaders)
 - **WebAssembly & Rust**
-- **Sometimes ARM64 Assembly too**
-- **These days Dlang is pulling my fascination too**
+
+> **Update (12th December 2026):** This README is old now. Since October 2026, I have gotten deep into Rust, D, assembly, compilers, interpreters, virtual machines & systems programming. These days, I am no more into web, games & graphics.
 
 I tried many languages/frameworks for 2–7 days each – C#, C++, Lua, Kotlin, Zig, Vue.js, React.js, Three.js, Babylon.js – but none resonated. So I discarded them and stuck to the web + Rust stack.
 
@@ -196,9 +195,9 @@ Developers obsess over state management, but often forget to manage their very o
 - **Email:** uft289@gmail.com
 - **Reddit:** [reddit/Anantattva](https://www.reddit.com/u/Anantattva/s/DHr6kNdvnu)
 - **My other repos:**
+  - [Friendly Virtual Machines](https://github.com/Anantattva/Friendly-Virtual-Machines)
   - [WebGPU/Canvas Projects](https://github.com/Anantattva/WebGPU-Canvas-Projects)
-  - [Rust Projects](https://github.com/Anantattva/Rust-Projects)
-
+  
 I'm always open to collaboration, feedback, or just a friendly chat.
 
 ---
