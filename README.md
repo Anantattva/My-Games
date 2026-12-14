@@ -75,11 +75,6 @@ I coded many more games & projects in between, but I left them incomplete. So th
 - **Link:** [PR #31306](https://github.com/vlang/v/pull/31306)
 ---
 
-## 🏂 Current Status
-> Currently, I am less into game, graphics & web; and more into virtual machines & interpreters.
-
-Check out my repo [Friendly Virtual Machines](https://github.com/Anantattva/Friendly-Virtual-Machines). It's a collection of tiny virtual machines & bytecode interpreters — each with it's unique design.
-
 ## 🧘 Mindset & Philosophy
 
 Besides commerce & coding, I have had strong affinity for meditation since very young age - maybe 10 or 11. I have always found myself failing to concentrate & meditate properly.
